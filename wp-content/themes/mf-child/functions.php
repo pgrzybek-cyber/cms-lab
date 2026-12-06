@@ -53,3 +53,8 @@ function mf_register_block_styles() {
         )
     );
 }
+
+// B1: Rejestracja dynamicznego bloku Informacja o firmie
+add_action('init', function () {
+    register_block_type(get_stylesheet_directory() . '/blocks/info-firmy');
+});
